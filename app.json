@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "righthere-project",
+    "slug": "snack-0383ecb0-6e9b-4b2b-b45f-5448c1109484",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nishitag.snack0383ecb06e9b4b2bb45f5448c1109484",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We use your location to show your position on the map and guide you to your destination.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We use your location to provide navigation and alerts even when the app is in the background.",
+        "NSLocationAlwaysUsageDescription": "We need access to your location at all times to keep tracking active and alert you near your destination.",
+        "NSMicrophoneUsageDescription": "This app uses the speaker and microphone for voice alerts and guidance.",
+        "UIBackgroundModes": [
+          "location",
+          "audio"
+        ]
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyAOVYRIgupAurZup5y1PRh8Ismb1A3lLao"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.nishitag.snack0383ecb06e9b4b2bb45f5448c1109484",
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyAOVYRIgupAurZup5y1PRh8Ismb1A3lLao"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ],
+      "foregroundService": {
+        "notificationTitle": "Location Tracking Active",
+        "notificationBody": "Tracking your location to alert you near your destination."
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-audio"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "53da1a02-c9bf-4068-a834-985f656d7381"
+      }
+    }
+  }
+}
